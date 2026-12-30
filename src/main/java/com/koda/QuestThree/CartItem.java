@@ -24,4 +24,9 @@ public class CartItem {
     public Product getProduct() {
         return this.product;
     }
+
+    public String getName() {
+        return this.product.getName();
+    }
+
 }

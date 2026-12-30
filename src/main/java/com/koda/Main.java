@@ -13,8 +13,8 @@ public class Main {
 
         Inventory inventory = new Inventory(Map.of(1, 10, 2, 5, 3, 8));
         List<OrderLine> items = List.of(
-                new OrderLine(1, 3),
-                new OrderLine(2, 2));
+                new OrderLine(1, 6),
+                new OrderLine(1, 5));
         System.out.println(inventory.processOrder(items));
 
         // ===== question 3

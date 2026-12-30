@@ -9,5 +9,8 @@ public class OrderLine {
             throw new IllegalArgumentException("quantity cannot be negative");
         }
 
+        this.productId = productId;
+        this.quantity = quantity;
+
     }
 }

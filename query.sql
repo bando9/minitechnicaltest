@@ -148,3 +148,6 @@ where total_sold = (
 group by category,name,total_sold
 order by category asc,
      name asc;
+
+select * from customers;
+select * from orders;

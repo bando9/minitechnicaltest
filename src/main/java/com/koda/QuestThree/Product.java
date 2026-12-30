@@ -15,6 +15,10 @@ public class Product {
         return this.id;
     }
 
+    public String getName() {
+        return this.name;
+    }
+
     public long getPrice() {
         return this.price;
     }
